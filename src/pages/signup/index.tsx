@@ -21,7 +21,7 @@ export default function Signup() {
         if (form.checkValidity()) {
             const data: any = {}
             form.querySelectorAll('input.form-control').forEach((input: FormControlProps) => {
-                if (input.name !== 're-password') data[input.name] = input.value;
+                if (input.name && input.name !== 're-password') data[input.name] = input.value;
             });
             signup(data);
         }
@@ -36,14 +36,15 @@ export default function Signup() {
                         <Form.Control name='email' type="email" required placeholder='Enter email' />
                         <Form.Control.Feedback type='invalid'>Please enter email</Form.Control.Feedback>
                     </Form.Group>
-                    <Form.Group id="password">
-                        <Form.Control name='password' type="password" required placeholder='Enter password' />
-                        <Form.Control.Feedback type='invalid'>Please enter password</Form.Control.Feedback>
+                    <Form.Group id="password" className='mb-3'>
+                        <Form.Control name='password' type="password" required
+                            placeholder='Enter password' minLength={8} />
+                        <Form.Control.Feedback type='invalid'>Please enter password (min 8 characters)</Form.Control.Feedback>
                     </Form.Group>
-
-                    <Form.Group id="password">
-                        <Form.Control name='re-password' type="password" required placeholder='Re enter password' />
-                        <Form.Control.Feedback type='invalid'>Please re-enter password</Form.Control.Feedback>
+                    <Form.Group id="re-password">
+                        <Form.Control name='re-password' type="password" required
+                            placeholder='Re enter password' minLength={8} />
+                        <Form.Control.Feedback type='invalid'>Please enter password (min 8 characters)</Form.Control.Feedback>
                     </Form.Group>
                     <div className='d-flex justify-content-end'>
                         <Button className="mt-3" type="submit" size='lg'>Signup</Button>

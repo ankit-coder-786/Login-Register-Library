@@ -1,9 +1,8 @@
 import { useState } from 'react';
 import './index.css';
-import { Button, Container, Form, Image, Row, type FormControlProps } from 'react-bootstrap';
+import { Button, Container, Form, Row, type FormControlProps } from 'react-bootstrap';
 import { useMutation } from '@tanstack/react-query';
 import { apiService } from '../../services/api';
-import reactLogo from '../../assets/react.svg';
 
 export default function Login() {
 
@@ -38,8 +37,9 @@ export default function Login() {
                         <Form.Control.Feedback type='invalid'>Please enter email</Form.Control.Feedback>
                     </Form.Group>
                     <Form.Group id="password">
-                        <Form.Control name='password' type="password" required placeholder='Enter password' />
-                        <Form.Control.Feedback type='invalid'>Please enter password</Form.Control.Feedback>
+                        <Form.Control name='password' type="password" required 
+                            placeholder='Enter password' minLength={8}/>
+                        <Form.Control.Feedback type='invalid'>Please enter password (min 8 characters)</Form.Control.Feedback>
                     </Form.Group>
                     <div className='d-flex justify-content-end'>
                         <Button className="mt-3" type="submit" size='lg'>Log In</Button>
