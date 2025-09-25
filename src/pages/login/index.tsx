@@ -3,6 +3,8 @@ import './index.css';
 import { Button, Container, Form, Row, type FormControlProps } from 'react-bootstrap';
 import { useMutation } from '@tanstack/react-query';
 import { apiService } from '../../services/api';
+import { dispatchAuthEvent } from '../../services/event-emitter/EventEmitter';
+import { SIGN_IN_SUCCESS } from '../../constants';
 
 export default function Login() {
 
@@ -10,7 +12,10 @@ export default function Login() {
 
     const { data, mutate: login } = useMutation({
         mutationKey: ['loginMutation'],
-        mutationFn: (data) => apiService.post('/auth/login', data).then(response => response)
+        mutationFn: (data) => apiService.post('/auth/login', data).then(response => response),
+        onSuccess: response => {
+            dispatchAuthEvent(SIGN_IN_SUCCESS, response.data);
+        }
     })
 
     // @ts-expect-error
