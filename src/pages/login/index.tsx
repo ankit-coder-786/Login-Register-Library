@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import './index.css';
-import { Button, Container, Form, Row, type FormControlProps } from 'react-bootstrap';
+import { Button, Container, Form, Image, Row, type FormControlProps } from 'react-bootstrap';
 import { useMutation } from '@tanstack/react-query';
 import { apiService } from '../../services/api';
+import reactLogo from '../../assets/react.svg';
 
 export default function Login() {
 
@@ -30,7 +31,7 @@ export default function Login() {
     return (
         <Container className="d-flex align-items-center justify-content-center vh-100">
             <Row>
-                <h3 className="mb-4">Log In</h3>
+                <h3 className='mb-3'>Log In</h3>
                 <Form onSubmit={(e) => handleSubmit(e)} validated={validated} noValidate={true}>
                     <Form.Group id="email" className='mb-3'>
                         <Form.Control name='email' type="email" required placeholder='Enter email' />
@@ -40,9 +41,9 @@ export default function Login() {
                         <Form.Control name='password' type="password" required placeholder='Enter password' />
                         <Form.Control.Feedback type='invalid'>Please enter password</Form.Control.Feedback>
                     </Form.Group>
-                    <Button className="w-100 mt-3" type="submit">
-                        Log In
-                    </Button>
+                    <div className='d-flex justify-content-end'>
+                        <Button className="mt-3" type="submit" size='lg'>Log In</Button>
+                    </div>
                 </Form>
             </Row>
         </Container>
