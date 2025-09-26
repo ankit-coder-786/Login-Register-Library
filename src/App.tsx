@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import './App.css'
 import Login from './pages/login';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
@@ -9,10 +9,12 @@ const queryClient = new QueryClient();
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <Routes>
-        <Route element={<Login />} path='/' />
-        <Route element={<Signup />} path='/signup' />
-      </Routes>
+      <BrowserRouter>
+        <Routes>
+          <Route element={<Login />} path='/' />
+          <Route element={<Signup />} path='/signup' />
+        </Routes>
+      </BrowserRouter>
     </QueryClientProvider>
   )
 }

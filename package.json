@@ -3,10 +3,22 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "main": "./dist/login-register-lib.umd.js",
+  "module": "./dist/login-register-lib.es.tsx",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/login-register-lib.es.tsx",
+      "require": "./dist/login-register-lib.umd.js"
+    },
+    "./style.css": "./dist/login-register-lib.css"
+  },
   "scripts": {
     "start": "vite",
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -31,6 +43,11 @@
     "globals": "^16.4.0",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.44.0",
-    "vite": "^7.1.7"
+    "vite": "^7.1.7",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
   }
 }
