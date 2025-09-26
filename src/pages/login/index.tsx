@@ -2,7 +2,7 @@ import { useState } from 'react';
 import './index.css';
 import { Button, Container, Form, Row, type FormControlProps } from 'react-bootstrap';
 import { useMutation } from '@tanstack/react-query';
-import { apiService } from '../../services/api';
+import apiService from '../../services/api';
 import { dispatchAuthEvent } from '../../services/event-emitter/EventEmitter';
 import { SIGN_IN_FAILED, SIGN_IN_SUCCESS } from '../../constants';
 

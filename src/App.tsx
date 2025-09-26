@@ -11,7 +11,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
         <Routes>
-          <Route element={<Login />} path='/' />
+          <Route element={<Login />} path='/login' />
           <Route element={<Signup />} path='/signup' />
         </Routes>
       </BrowserRouter>
