@@ -4,7 +4,7 @@ import { Button, Container, Form, Row, type FormControlProps } from 'react-boots
 import { useMutation } from '@tanstack/react-query';
 import { apiService } from '../../services/api';
 import { dispatchAuthEvent } from '../../services/event-emitter/EventEmitter';
-import { SIGN_IN_SUCCESS } from '../../constants';
+import { SIGN_IN_FAILED, SIGN_IN_SUCCESS } from '../../constants';
 
 export default function Login() {
 
@@ -13,9 +13,8 @@ export default function Login() {
     const { mutate: login } = useMutation({
         mutationKey: ['loginMutation'],
         mutationFn: (data) => apiService.post('/auth/login', data).then(response => response),
-        onSuccess: response => {
-            dispatchAuthEvent(SIGN_IN_SUCCESS, response.data);
-        }
+        onSuccess: response => { dispatchAuthEvent(SIGN_IN_SUCCESS, response.data) },
+        onError: error => { dispatchAuthEvent(SIGN_IN_FAILED, error) }
     })
 
     // @ts-expect-error
@@ -42,8 +41,8 @@ export default function Login() {
                         <Form.Control.Feedback type='invalid'>Please enter email</Form.Control.Feedback>
                     </Form.Group>
                     <Form.Group id="password">
-                        <Form.Control name='password' type="password" required 
-                            placeholder='Enter password' minLength={8}/>
+                        <Form.Control name='password' type="password" required
+                            placeholder='Enter password' minLength={8} />
                         <Form.Control.Feedback type='invalid'>Please enter password (min 8 characters)</Form.Control.Feedback>
                     </Form.Group>
                     <div className='d-flex justify-content-end'>
