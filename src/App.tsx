@@ -7,6 +7,7 @@ import Signup from './pages/signup';
 const queryClient = new QueryClient();
 
 function App() {
+
   return (
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>

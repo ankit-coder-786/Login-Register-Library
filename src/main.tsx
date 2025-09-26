@@ -4,8 +4,6 @@ import './index.css'
 export { default as AuthFlow } from './App.tsx';
 
 export { useAuthEvents } from './hooks/useAuthEvents.ts';
-export { dispatchAuthEvent } from './services/event-emitter/EventEmitter.ts';
+export { dispatchAuthEvent, onLogout } from './services/event-emitter/EventEmitter.ts';
 
-export {default as APIService } from './services/api';
-
-export { SIGN_IN_SUCCESS, SIGN_IN_FAILED, UNAUTHORIZED_ACCESS } from './constants/index.ts';
+export { SIGN_IN_SUCCESS, SIGN_IN_FAILED, UNAUTHORIZED_ACCESS, LOGOUT_EVENT } from './constants/index.ts';
