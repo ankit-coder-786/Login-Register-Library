@@ -8,7 +8,7 @@ export default function Signup() {
 
     const [validated, setValidated] = useState(false);
 
-    const { data, mutate: signup } = useMutation({
+    const { mutate: signup } = useMutation({
         mutationKey: ['signupMutation'],
         mutationFn: (data) => apiService.post('/auth/signup', data).then(response => response)
     })

@@ -10,7 +10,7 @@ export default function Login() {
 
     const [validated, setValidated] = useState(false);
 
-    const { data, mutate: login } = useMutation({
+    const { mutate: login } = useMutation({
         mutationKey: ['loginMutation'],
         mutationFn: (data) => apiService.post('/auth/login', data).then(response => response),
         onSuccess: response => {
