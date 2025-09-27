@@ -3,14 +3,16 @@ import './index.css';
 import { Button, Container, Form, Row, type FormControlProps } from 'react-bootstrap';
 import { useMutation } from '@tanstack/react-query';
 import apiService from '../../services/api';
+import { useNavigate } from 'react-router-dom';
 
 export default function Signup() {
-
+    const navigate = useNavigate();
     const [validated, setValidated] = useState(false);
 
     const { mutate: signup } = useMutation({
         mutationKey: ['signupMutation'],
-        mutationFn: (data) => apiService.post('/auth/signup', data).then(response => response)
+        mutationFn: (data) => apiService.post('/auth/signup', data).then(response => response),
+        onSuccess: () => navigate('/login', { replace: true })
     })
 
     // @ts-expect-error

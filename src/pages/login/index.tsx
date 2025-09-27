@@ -5,10 +5,12 @@ import { useMutation } from '@tanstack/react-query';
 import apiService from '../../services/api';
 import { dispatchAuthEvent } from '../../services/event-emitter/EventEmitter';
 import { SIGN_IN_FAILED, SIGN_IN_SUCCESS } from '../../constants';
+import { useNavigate } from 'react-router-dom';
 
 export default function Login() {
 
     const [validated, setValidated] = useState(false);
+    const navigate = useNavigate();
 
     const { mutate: login } = useMutation({
         mutationKey: ['loginMutation'],
@@ -31,6 +33,10 @@ export default function Login() {
         }
     }
 
+    const onRegister = (e:any) => {
+        e.preventDefault();
+        navigate('/signup');
+    }
     return (
         <Container className="d-flex align-items-center justify-content-center vh-100">
             <Row>
@@ -45,6 +51,7 @@ export default function Login() {
                             placeholder='Enter password' minLength={8} />
                         <Form.Control.Feedback type='invalid'>Please enter password (min 8 characters)</Form.Control.Feedback>
                     </Form.Group>
+                    <p className='mt-3'>New here ? Let's <a href="#" onClick={onRegister}>Register</a></p>
                     <div className='d-flex justify-content-end'>
                         <Button className="mt-3" type="submit" size='lg'>Log In</Button>
                     </div>
