@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/~palliankit123/login-register-lib.git"
+    "url": "https://gitlab.com/opensource007/login-register-npm-library"
   },
   "main": "./dist/login-register-lib.umd.js",
   "module": "./dist/login-register-lib.es.tsx",
