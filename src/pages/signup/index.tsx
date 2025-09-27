@@ -29,6 +29,10 @@ export default function Signup() {
         }
     }
 
+    const onLogin = () => {
+        navigate('/login', { replace: true })
+    }
+
     return (
         <Container className="d-flex align-items-center justify-content-center vh-100">
             <Row>
@@ -48,6 +52,7 @@ export default function Signup() {
                             placeholder='Re enter password' minLength={8} />
                         <Form.Control.Feedback type='invalid'>Please enter password (min 8 characters)</Form.Control.Feedback>
                     </Form.Group>
+                    <p className='mt-3'>Already have account ? Let's <a href="#" onClick={onLogin}>Login</a></p>
                     <div className='d-flex justify-content-end'>
                         <Button className="mt-3" type="submit" size='lg'>Signup</Button>
                     </div>

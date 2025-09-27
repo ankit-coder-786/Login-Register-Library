@@ -53,3 +53,6 @@ VITE_SIGNUP_URL=/auth/signup
 VITE_LOGOUT_URL=/auth/logout
 ```
 Note: you need to setup your backend apis as provided above.
+
+
+![Login Screen](https://gitlab.com/opensource007/screenshots/-/raw/main/login-screenshot.png?ref_type=heads)
