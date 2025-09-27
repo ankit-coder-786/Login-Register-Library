@@ -3,7 +3,8 @@ import { dispatchAuthEvent } from "../event-emitter/EventEmitter";
 import { UNAUTHORIZED_ACCESS } from "../../constants";
 
 const apiService = axios.create({
-    baseURL: import.meta.env.VITE_BASE_URL
+    baseURL: import.meta.env.VITE_BASE_URL,
+    withCredentials: true,
 })
 
 apiService.interceptors.response.use(
