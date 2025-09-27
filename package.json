@@ -3,6 +3,7 @@
   "name": "login-register-lib",
   "description": "Reactjs Library for automating login, register workflows in frontend.",
   "type": "module",
+  "author": "Ankit",
   "license": "MIT",
   "repository": {
     "type": "git",
