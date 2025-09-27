@@ -55,4 +55,19 @@ VITE_LOGOUT_URL=/auth/logout
 Note: you need to setup your backend apis as provided above.
 
 
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!  
+Feel free to check the [issues page](https://gitlab.com/opensource007/login-register-npm-library/-/issues).  
+
+1. Fork the repo  
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)  
+3. Commit your changes (`git commit -m 'Add some feature'`)  
+4. Push to the branch (`git push origin feature/amazing-feature`)  
+5. Open a Merge Request  
+
+Check out [CONTRIBUTING.md](./CONTRIBUTING.md) for more details.
+
+
 ![Login Screen](https://gitlab.com/opensource007/screenshots/-/raw/main/login-screenshot.png?ref_type=heads)
+
