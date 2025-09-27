@@ -1,0 +1,28 @@
+# Log files
+npm-debug.log*
+*.log
+
+# Dependency directories
+node_modules
+
+# Build artifacts
+build/
+dist/
+coverage/
+
+# Test and development files
+*.test.js
+*.spec.js
+__tests__/
+tests/
+examples/
+temp/
+
+# Configuration files
+# These should generally be in .gitignore, but can be added here for extra safety.
+.env
+.npmrc
+
+# Editor and OS junk files
+.DS_Store
+.vscode/
