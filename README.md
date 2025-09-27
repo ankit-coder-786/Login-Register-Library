@@ -19,3 +19,37 @@ It helps developers quickly bootstrap authentication features without reinventin
 
 ```bash
 npm install react-login-register
+```
+### Include Authflow in your desired component
+
+```
+import {AuthFlow} from 'login-register-lib';
+
+function App() {
+  return (
+    <>
+    <AuthFlow />
+    </>
+  )
+}
+```
+
+Note: Remove any overriding styles in :root to avoid UI disturbance, like text-align: center
+
+### Include Styles in main.tsx
+
+`import 'login-register-lib/style.css'`
+
+
+## ⚙️ Url env settings
+Currently the backend urls are fixed, we are working on to make it dynamically configure it, any contribution is most welcome.
+
+```
+Following are current urls:
+
+VITE_BASE_URL=http://localhost:4000/
+VITE_LOGIN_URL=/auth/login
+VITE_SIGNUP_URL=/auth/signup
+VITE_LOGOUT_URL=/auth/logout
+```
+Note: you need to setup your backend apis as provided above.
