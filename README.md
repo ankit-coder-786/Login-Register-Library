@@ -8,9 +8,10 @@ It helps developers quickly bootstrap authentication features without reinventin
 ## ✨ Features
 
 - 🔐 **Secure Authentication** with HttpOnly cookies (prevents XSS token theft).  
-- 🔄 **Login / Register Pages** built with React Bootstrap components.  
-- 🔄 **DARK / LIGHT Modes** builtin dark/light mode adaptable based on your system setting.  
-- 🔄 **Auto Logout on unauthorized access** logs user out if token not present.  
+- 🚪 **Login / Register Pages** built with React Bootstrap components.  
+- ✅ **Validations Included** built in form validations added.  
+- 🌓 **DARK / LIGHT Modes** builtin dark/light mode adaptable based on your system setting.  
+- 🚫 **Auto Logout on unauthorized access** logs user out if token not present.  
 <!-- - 🚦 **Routing Guard** using React Router DOM.   -->
 <!-- - 🧑‍💻 **Customizable UI** – extend or replace default forms easily.   -->
 - ⚡ **Plug & Play Setup** – integrate into existing React apps quickly.  
