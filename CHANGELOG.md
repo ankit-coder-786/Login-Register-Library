@@ -19,3 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `<AuthFlow>` Component which can be included in your project.  
 - Support for HttpOnly cookie-based authentication  
 - Default Bootstrap-styled login/register forms  
+
+## [1.0.0] - 2025-09-25
+### Added
+- Added ApiService for api requests
