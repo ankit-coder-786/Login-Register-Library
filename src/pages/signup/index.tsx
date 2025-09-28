@@ -4,6 +4,7 @@ import { Button, Container, Form, Row, type FormControlProps } from 'react-boots
 import { useMutation } from '@tanstack/react-query';
 import apiService from '../../services/api';
 import { useNavigate } from 'react-router-dom';
+import { LOGIN_ROUTE } from '../../constants';
 
 export default function Signup() {
     const navigate = useNavigate();
@@ -12,7 +13,7 @@ export default function Signup() {
     const { mutate: signup } = useMutation({
         mutationKey: ['signupMutation'],
         mutationFn: (data) => apiService.post('/auth/signup', data).then(response => response),
-        onSuccess: () => navigate('/login', { replace: true })
+        onSuccess: () => navigate(LOGIN_ROUTE, { replace: true })
     })
 
     // @ts-expect-error
@@ -30,7 +31,7 @@ export default function Signup() {
     }
 
     const onLogin = () => {
-        navigate('/login', { replace: true })
+        navigate(LOGIN_ROUTE, { replace: true })
     }
 
     return (
