@@ -47,7 +47,19 @@ Note: Remove any overriding styles in :root to avoid UI disturbance, like text-a
 
 ### Include Styles in main.tsx
 
-`import 'login-register-lib/style.css'`
+```
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.tsx'
+import 'login-register-lib/style.css'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+```
 
 ---
 ## ⚙️ Url env settings
