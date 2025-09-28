@@ -9,6 +9,7 @@ It helps developers quickly bootstrap authentication features without reinventin
 
 - 🔐 **Secure Authentication** with HttpOnly cookies (prevents XSS token theft).  
 - 🔄 **Login / Register Pages** built with React Bootstrap components.  
+- 🔄 **DARK / LIGHT Modes** builtin dark/light mode adaptable based on your system setting.  
 <!-- - 🚦 **Routing Guard** using React Router DOM.   -->
 <!-- - 🧑‍💻 **Customizable UI** – extend or replace default forms easily.   -->
 - ⚡ **Plug & Play Setup** – integrate into existing React apps quickly.  
@@ -41,7 +42,9 @@ Note: Remove any overriding styles in :root to avoid UI disturbance, like text-a
 `import 'login-register-lib/style.css'`
 
 
+
 ## ⚙️ Url env settings
+
 Currently the backend urls are fixed, we are working on to make it dynamically configure it, any contribution is most welcome.
 
 ```
