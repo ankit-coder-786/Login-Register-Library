@@ -26,19 +26,15 @@ npm install react-login-register
 
 ```
 import { AuthFlow, useAuthEvents, SIGN_IN_SUCCESS, UNAUTHORIZED_ACCESS } from "login-register-lib";
-import { useNavigate } from "react-router-dom";
 
 export default function App() {
-    const navigate = useNavigate();
 
     useAuthEvents(SIGN_IN_SUCCESS, (error: any) => {
         console.log('App received SIGN_IN_SUCCESS event!', error);
-        navigate('/home');
     })
     
     useAuthEvents(UNAUTHORIZED_ACCESS, (error: any) => {
         console.log('App received Unauthorized event!', error);
-        navigate('/login');
     })
 
     return (
