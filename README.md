@@ -43,7 +43,8 @@ export default function App() {
 }
 ```
 
-Note: Remove any overriding styles in :root to avoid UI disturbance, like text-align: center
+> Note: Remove any overriding styles in :root to avoid UI disturbance, like text-align: center, display: flex from index.css
+
 
 ### Include Styles in main.tsx
 
@@ -74,7 +75,7 @@ VITE_LOGIN_URL=/auth/login
 VITE_SIGNUP_URL=/auth/signup
 VITE_LOGOUT_URL=/auth/logout
 ```
-Note: you need to setup your backend apis as provided above.
+> Note: you need to setup your backend apis as provided above.
 
 
 ## 🤝 Contributing
@@ -88,7 +89,7 @@ Feel free to check the [issues page](https://gitlab.com/opensource007/login-regi
 4. Push to the branch (`git push origin feature/amazing-feature`)  
 5. Open a Merge Request  
 
-Check out [CONTRIBUTING.md](https://gitlab.com/opensource007/login-register-npm-library/-/blob/master/CONTRIBUTING.md) for more details.
+> Check out [CONTRIBUTING.md](https://gitlab.com/opensource007/login-register-npm-library/-/blob/master/CONTRIBUTING.md) for more details.
 
 
 ![Login Screen](https://gitlab.com/opensource007/screenshots/-/raw/main/login-screenshot.png?ref_type=heads)
