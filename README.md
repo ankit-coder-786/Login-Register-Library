@@ -29,8 +29,9 @@ import { AuthFlow, useAuthEvents, SIGN_IN_SUCCESS, UNAUTHORIZED_ACCESS } from "l
 
 export default function App() {
 
-    useAuthEvents(SIGN_IN_SUCCESS, (error: any) => {
-        console.log('App received SIGN_IN_SUCCESS event!', error);
+    useAuthEvents(SIGN_IN_SUCCESS, (response: any) => {
+        console.log('App received SIGN_IN_SUCCESS event!', response);
+        // navigate to your homepage from here eg. navigate('/home');
     })
     
     useAuthEvents(UNAUTHORIZED_ACCESS, (error: any) => {
